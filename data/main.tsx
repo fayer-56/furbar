@@ -10,19 +10,19 @@ export const StaticDataWebsite = {
     nav: [
       {
         title: "Accueil",
-        href: "#",
+        href: "/",
       },
       {
         title: "À Propos",
-        href: "#",
+        href: "/about",
       },
       {
         title: "Planning",
-        href: "#",
+        href: "https://espace-membres.lorient.furbar.fr/dashboard/planning",
       },
       {
         title: "Contact",
-        href: "#",
+        href: "/contact",
       },
     ],
   },
