@@ -37,7 +37,7 @@ export default function Home() {
         </div>
         <div className="top-0 bottom-0 left-0 right-0 w-full h-full z-1 absolute backdrop-blur"></div>
         <h1 className="text-4xl z-50">
-          Le Furbar du Pays de Lorient arrivent bientôt...
+          Le Furbar du Pays de Lorient arrive bientôt...
         </h1>
         <p className={`${body.className}  z-50`}>
           Pour plus d&apos;information, merci de contacter :{" "}
